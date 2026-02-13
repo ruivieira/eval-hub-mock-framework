@@ -2,7 +2,7 @@
 # Minimal dependencies for the mock adapter
 
 # EvalHub SDK for adapter interface
-eval-hub-sdk[adapter] @ git+https://github.com/eval-hub/eval-hub-sdk.git@main
+eval-hub-sdk[adapter] @ git+https://github.com/ruivieira/eval-hub-sdk.git@mlflow
 
 # Pydantic for data models (required by evalhub-sdk)
 pydantic>=2.0.0
